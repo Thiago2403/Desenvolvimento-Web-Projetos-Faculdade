@@ -1,0 +1,4 @@
+# Link Miro
+## Análise de 3 sites 
+- https://miro.com/welcomeonboard/elFUR1BoQk9QbytWbkxIemx3eE56UFJ5NHVxVFc4dXhZRWhDb2RJV2pUQitxbHlpaVJHaGdoYVlhcWtoelM0YmJFWHc1SXFiRVduR2xPY2ZtUUU3OU0rS1plbGdTZW9CbTRCWXhiZGlvSkRnWlRUcEhYWGJiQWZ3Z2JuOGg4bXR0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=131890157672
+  
